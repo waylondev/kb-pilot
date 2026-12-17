@@ -1,5 +1,9 @@
 # kb-pilot
 
+[![contract & regression](https://github.com/waylondev/kb-pilot/actions/workflows/contract-tests.yml/badge.svg)](https://github.com/waylondev/kb-pilot/actions/workflows/contract-tests.yml)
+[![license](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+![python](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)
+
 > TOC + source = knowledge base. Let the LLM read like a human, instead of shredding books into a vector database.
 
 **Core insight**: For well-structured Markdown knowledge bases, an LLM can often answer accurately with **a precise TOC and the relevant source text**, without adding vector embeddings, chunk splitting, or entity-relationship graphs. See [AGENTS.md](./AGENTS.md) for the design principles — what the system forbids and why. They are stated there and only there; this README does not paraphrase them.
